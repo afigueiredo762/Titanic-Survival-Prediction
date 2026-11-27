@@ -1,0 +1,24 @@
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Data (opcional: remova se quiser subir o CSV)
+# data/*.csv
+# !data/.gitkeep
+
+# Models (opcional: remova se quiser subir o .joblib)
+# models/*.joblib
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
