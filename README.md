@@ -102,8 +102,6 @@ jupyter notebook
 # 📁 Repository Structure
 
 ```
-├── data/
-│   └── train.csv
 ├── Models/
 │   └── titanic_linear_pipeline.joblib
 ├── Notebooks/
